@@ -87,7 +87,6 @@ Example blob:
 
 ```
 1.0
-2
 transform_start transform_size 2
 debugnames_start debugnames_start 1
 0 1 // ids for transform components
