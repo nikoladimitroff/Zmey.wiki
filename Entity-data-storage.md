@@ -6,7 +6,7 @@ Entity data in Zmey is stored in two major categories - per entity class and per
 
 ### JSON
 
-```json
+```js
 {
     "name": "Magician", // The name of the type
     "extends": "Actor", // What type does this one extend (inherit from)
