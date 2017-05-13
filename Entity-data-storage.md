@@ -10,7 +10,7 @@ Entity data in Zmey is stored in two major categories - per entity class and per
 {
     "name": "Magician", // The name of the type
     "extends": "Actor", // What type does this one extend (inherit from)
-    "components: [{ // A list of components to be added to each instance of the class and their default values
+    "components": [{ // A list of components to be added to each instance of the class and their default values
         "name": "transform", // Name of a component
          // Default values of some component specific data
          // Note that this component may already exist in the parents, but this will override the default value
