@@ -75,9 +75,7 @@ transform 0x20 debugname 0x24 // Example values; 1 is 0x20 bytes from the start 
 
 ```
 version // Version of the file
-id_start id_count // The offset to the list of entity ids and their count
-component1_start component1_count component1_size // The offset to the data for component1, the number of data instances their count
-...
+component_name component_instances_count component_instance_data_size
 id1 id2 id3 id4... // The list of ids for component_1
 component1_entity_data component1_entity_data... // List of data for component1
 ... // Similar list for all other components
@@ -87,11 +85,11 @@ Example blob:
 
 ```
 1.0
-transform_start transform_size 2
-debugnames_start debugnames_start 1
+Transform 2 8
 0 1 // ids for transform components
 x y z q1 q2 q3 q4 s // Transform data for id 0 in SQT
 x y z q1 q2 q3 q4 s // Transform data for id 1 in SQT
+DebugName 1 32
 1 // ids for debugname components
 "Pikachu" // Debug name data for id 1
 ```
