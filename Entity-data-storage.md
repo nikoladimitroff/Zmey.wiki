@@ -75,6 +75,7 @@ transform 0x20 debugname 0x24 // Example values; 1 is 0x20 bytes from the start 
 
 ```
 version // Version of the file
+entityCount // The number of entities contained in this world section
 component_name component_instances_count component_instance_data_size
 id1 id2 id3 id4... // The list of ids for component_1
 component1_entity_data component1_entity_data... // List of data for component1
