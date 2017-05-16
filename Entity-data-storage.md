@@ -76,7 +76,7 @@ transform 0x20 debugname 0x24 // Example values; 1 is 0x20 bytes from the start 
 ```
 version // Version of the file
 entityCount // The number of entities contained in this world section
-component_name component_instances_count component_instance_data_size
+component_name component_instances_count
 id1 id2 id3 id4... // The list of ids for component_1
 component1_entity_data component1_entity_data... // List of data for component1
 ... // Similar list for all other components
@@ -86,7 +86,8 @@ Example blob:
 
 ```
 1.0
-Transform 2 8
+2
+Transform 2
 0 1 // ids for transform components
 x y z q1 q2 q3 q4 s // Transform data for id 0 in SQT
 x y z q1 q2 q3 q4 s // Transform data for id 1 in SQT
