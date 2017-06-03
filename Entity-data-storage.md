@@ -28,7 +28,7 @@ Entity data in Zmey is stored in two major categories - per entity class and per
 ### Binary blob
 
 ```
-classType
+marker for class descriptor
 version
 namehash
 parenthash
@@ -40,6 +40,7 @@ list of components, each containing component hash, followed by its data, flatte
 Example binary blob:
 
 ```
+0
 1.0
 1234567890
 0987654321
@@ -75,6 +76,7 @@ debugname
 ### Blob
 
 ```
+marker for world section descriptor
 version // Version of the file
 entityCount // The number of entities contained in this world section
 component_name component_instances_count
@@ -86,6 +88,7 @@ component1_entity_data component1_entity_data... // List of data for component1
 Example blob:
 
 ```
+1
 1.0
 2
 Transform 2
