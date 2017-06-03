@@ -31,7 +31,6 @@ Entity data in Zmey is stored in two major categories - per entity class and per
 marker for class descriptor
 version
 namehash
-parenthash
 list of components, each containing component hash, followed by its data, flattened
 ```
 
@@ -43,7 +42,6 @@ Example binary blob:
 0
 1.0
 1234567890
-0987654321
 transform
 1 2 3
 debugname
