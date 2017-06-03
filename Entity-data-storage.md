@@ -28,6 +28,7 @@ Entity data in Zmey is stored in two major categories - per entity class and per
 ### Binary blob
 
 ```
+classType
 version
 namehash
 parenthash
